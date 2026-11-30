@@ -1,0 +1,4 @@
+interface:
+  display_name: "Problem Solver"
+  short_description: "診斷並修復阻礙任務的指令、建置、環境、相依套件、MCP 與設定錯誤，驗證通過後回到原任務"
+  default_prompt: "使用 $problem-solver 診斷目前的技術阻礙、提出最小可回復修正並驗證原任務已恢復。"
